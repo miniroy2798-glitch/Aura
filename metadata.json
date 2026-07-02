@@ -1,0 +1,6 @@
+{
+  "name": "Digital Memory Diary",
+  "description": "A sophisticated digital memory diary that uses AI to design personalized, scrapbook-style collages from user photos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

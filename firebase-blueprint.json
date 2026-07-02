@@ -1,0 +1,13 @@
+{
+  "collections": [
+    {
+      "name": "collages",
+      "rules": [
+        "read",
+        "create: if request.auth != null && request.resource.data.userId == request.auth.uid",
+        "update: if request.auth != null && resource.data.userId == request.auth.uid",
+        "delete: if request.auth != null && resource.data.userId == request.auth.uid"
+      ]
+    }
+  ]
+}
